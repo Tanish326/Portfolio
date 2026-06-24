@@ -81,10 +81,18 @@ const Home = () => {
         className="mt-16"
 
       >
-
-        <h2 className="text-3xl text-emerald-500 mb-5">
-          About
-        </h2>
+<motion.div
+  initial={{
+    y: 100,
+    opacity: 0
+  }}
+  animate={{
+    y: 0,
+    opacity: 1
+  }}
+>
+  About Me
+</motion.div>
 
 
         <p className="text-gray-300 text-lg leading-8 max-w-3xl">
